@@ -376,3 +376,11 @@ Mit der Zeit können immer mehr Figuren eingeführt werden – so wird das Spiel
   material: "Kein Material nötig"
 )
 Alle sitzen im Kreis, ein Platz ist leer. Eine*r der Teilnehmer*innen rechts oder links vom freien Stuhl beginnt, indem er/sie auf den Stuhl rückt und sagt: „Ich fahre Zug“, der/die Nächste in der Reihenfolge rutscht nach und sagt „ich fahre mit“, wieder der/die Nächste rutscht nach und sagt „und ich fahre schwarz mit …“. Dazu nennt er/sie einen Namen aus der Runde. Der/die genannte Teilnehmer*in steht auf und besetzt den frei gewordenen Platz. Um den nun neu frei gewordenen Platz „streiten“ sich die beiden, die dem Stuhl am nächsten sitzen und es startet von vorne.
+
+== Ente Ente Ganz
+#info(
+  groesse: [8-40 Spieler\*innen],
+  alter: "6",
+  material: "Kein Material nötig"
+)
+Alle setzen sich im Kreis auf den Boden und schauen zur Mitte. Eine Person ist der Läufer und geht außen um den Kreis herum. Dabei tippt sie jedem Sitzenden leicht auf den Kopf und sagt jedes Mal „Ente“. Irgendwann sagt sie stattdessen „Gans“. Jetzt springt die Gans sofort auf und rennt dem Läufer hinterher. Der Läufer muss einmal komplett um den Kreis laufen und sich auf den freien Platz der Gans setzen, bevor er gefangen wird. Schafft er das, ist die Gans der neue Läufer. Wird er gefangen, muss er sich zur Strafe in die Mitte des Kreises setzen (den „Suppentopf“) und das Spiel geht mit einem neuen Läufer weiter.
